@@ -1,5 +1,9 @@
 <h1 align="center">Hello 👋, I'm MambuLab</h1>
-<h3 align="center">yay -S mambulab</h3>
+
+<details>
+  <pre><code>yay -S MambuLab</code></pre>
+</details>
+
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=mambulab&label=Profile%20views&color=0e75b6&style=flat" alt="mambulab" /> </p>
 
